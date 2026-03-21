@@ -1,9 +1,10 @@
 {
   "name": "club-publication-2025",
   "version": "1.0.0",
-  "description": "",
+  "description": "team411 部誌 2025",
   "main": "convert.js",
   "scripts": {
+    "build": "node convert.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -17,8 +18,5 @@
   "bugs": {
     "url": "https://github.com/team411-uec/club-publication-2025/issues"
   },
-  "homepage": "https://github.com/team411-uec/club-publication-2025#readme",
-  "dependencies": {
-    "pdfkit": "^0.18.0"
-  }
+  "homepage": "https://github.com/team411-uec/club-publication-2025#readme"
 }
